@@ -38,6 +38,7 @@ module MItamaeSpec
         out: File::NULL, err: File::NULL, exception: true,
       )
       # The go-httpbin image runs as a non-root user, so the mounted files have to be world-readable.
+      FileUtils.chmod(0o755, cert_dir)
       FileUtils.chmod(0o644, ["#{cert_dir}/cert.pem", "#{cert_dir}/key.pem"])
     end
 
