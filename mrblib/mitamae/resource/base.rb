@@ -54,6 +54,10 @@ module MItamae
         @resource_type ||= self.class.to_s.split("::").last.gsub(/([a-z\d])([A-Z])/, '\1_\2').downcase!
       end
 
+      def description
+        "#{resource_type}[#{resource_name}]"
+      end
+
       private
 
       def process_attributes
