@@ -1,3 +1,8 @@
+## v2.0.7
+
+- Show the resource name in the log when a `sensitive` file or template has a
+  diff
+
 ## v2.0.6
 
 - Fix `file` and `template` with `sensitive true` reporting a hidden diff on
