@@ -16,7 +16,7 @@ describe 'file resource with sensitive' do
   end
 
   it 'reports a diff without its content when the content changes' do
-    expect(@created).to include('diff exists, but not displaying sensitive content')
+    expect(@created).to include('file[/tmp/file_sensitive]: diff exists, but not displaying sensitive content')
     expect(@created).not_to include('Hello, Sensitive')
   end
 

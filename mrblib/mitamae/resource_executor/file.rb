@@ -127,7 +127,7 @@ module MItamae
       def show_content_diff
         if @modified
           if attributes.sensitive
-            MItamae.logger.info "diff exists, but not displaying sensitive content"
+            MItamae.logger.info "#{@resource.description}: diff exists, but not displaying sensitive content"
             return
           end
 
